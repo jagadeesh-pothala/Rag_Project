@@ -1,0 +1,10 @@
+pytesseract
+sentence-transformers
+langchain-community
+langchain-text-splitters
+pymupdf
+Pillow
+requests
+python-dotenv
+streamlit
+groq
